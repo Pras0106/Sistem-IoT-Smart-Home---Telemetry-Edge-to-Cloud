@@ -1,0 +1,42 @@
+# === C / C++ ===
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.out
+*.exe
+firmware-sensor-c/build/
+edge-gateway-cpp/build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# === Go ===
+ingestion-go/build/
+*.test
+*.prof
+
+# === Rust ===
+stream-processor-rust/target/
+**/*.rs.bk
+
+# === Dart / Flutter ===
+control-app-flutter/.dart_tool/
+control-app-flutter/.flutter-plugins
+control-app-flutter/.flutter-plugins-dependencies
+control-app-flutter/.packages
+control-app-flutter/build/
+control-app-flutter/.metadata
+.pub-cache/
+.pub/
+
+# === Docker / Environment / IDE ===
+.env
+.env.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
