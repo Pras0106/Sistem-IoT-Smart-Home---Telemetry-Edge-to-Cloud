@@ -1,5 +1,12 @@
 # Sistem IoT Smart Home & Telemetry Edge-to-Cloud
 
+## Demonstrasi
+
+
+https://github.com/user-attachments/assets/a28d3fb8-6f06-4a5a-a190-c04d702fa2af
+
+
+
 Arsitektur monorepo *end-to-end* untuk simulasi sistem IoT Smart Home & Telemetry **tanpa perangkat keras fisik**, menggabungkan 6 teknologi dalam satu pipeline terintegrasi:
 
 1. **Virtual Sensor Firmware (`firmware-sensor-c/`)** — C11 (`gcc`, `Makefile`) dengan paket biner `#pragma pack(push, 1)` (62 byte + CRC-16) dan `#ifdef SIMULATION_MODE`.
@@ -92,7 +99,7 @@ Simulator ini mengirim paket biner dari `SENSOR-LIVING-ROOM`, `SENSOR-KITCHEN`, 
 ```bash
 cd control-app-flutter
 flutter pub get
-flutter run -d chrome
+flutter run -d web-server --web-port=8085
 ```
 > **Catatan Android Emulator:** Gunakan `--dart-define=API_HOST=10.0.2.2` saat menjalankan `flutter run` agar dapat terhubung ke `localhost:8080` host.
 
